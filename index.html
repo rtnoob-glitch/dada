@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Тату-мастер | Черно-белые тату в аниме стиле</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23000' rx='10'/><path d='M 20 25 L 30 25 L 50 65 L 70 25 L 80 25 L 50 85 Z' fill='%23fff' stroke='%23000' stroke-width='1.5' stroke-linejoin='round'/></svg>">
+    <link rel="apple-touch-icon" href="favicon.svg">
+    <meta name="theme-color" content="#000000">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="anime-lines"></div>
+            <div class="speed-lines"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">voodoo</span>
+                <span class="title-subtitle">Тату-мастер</span>
+            </h1>
+            <p class="hero-slogan">Черно-белые тату в аниме стиле</p>
+            <a href="#booking" class="btn-primary">Записаться</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">voodoo</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О мастере</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#schedule">График</a></li>
+                <li><a href="#prices">Цены</a></li>
+                <li><a href="#booking">Запись</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О мастере</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-master-photo">
+                    <div class="master-photo-wrapper">
+                        <img 
+                            src="images/master/master-photo.jpg" 
+                            alt="Регина - тату-мастер" 
+                            class="master-photo"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="photo-placeholder" style="display: none;">
+                            <div class="hash-pattern"></div>
+                            <p>Фото мастера</p>
+                        </div>
+                        <div class="photo-frame"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="speech-bubble">
+                        <p>Привет! Я Регина — тату-мастер, специализирующийся на черно-белых татуировках в аниме стиле. Каждая работа — это история, воплощенная в тонких линиях и контрастных тенях.</p>
+                        <p>Мой стиль сочетает эстетику японской манги с современными техниками татуировки. Я создаю уникальные эскизы, которые отражают вашу индивидуальность и любовь к аниме-культуре.</p>
+                    </div>
+                    <div class="anime-frame frame-1"></div>
+                    <div class="anime-frame frame-2"></div>
+                </div>
+            </div>
+            <div class="about-video-section">
+                <div class="about-video">
+                    <div class="video-wrapper">
+                        <video 
+                            class="about-video-player" 
+                            controls 
+                            poster="images/video/poster.jpg"
+                            preload="metadata">
+                            <source src="images/video/master-work.mp4" type="video/mp4">
+                            <source src="images/video/master-work.webm" type="video/webm">
+                            Ваш браузер не поддерживает видео.
+                        </video>
+                        <div class="video-placeholder" style="display: none;">
+                            <div class="hash-pattern"></div>
+                            <p>Видео не найдено</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Галерея работ</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-image="1">
+                    <img src="images/gallery/work1.jpg" alt="Тату работа 1" class="gallery-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="gallery-placeholder" style="display: none;">
+                        <div class="gallery-pattern"></div>
+                        <span class="gallery-label">Работа #1</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="2">
+                    <img src="images/gallery/work2.jpg" alt="Тату работа 2" class="gallery-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="gallery-placeholder" style="display: none;">
+                        <div class="gallery-pattern"></div>
+                        <span class="gallery-label">Работа #2</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="3">
+                    <img src="images/gallery/work3.jpg" alt="Тату работа 3" class="gallery-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="gallery-placeholder" style="display: none;">
+                        <div class="gallery-pattern"></div>
+                        <span class="gallery-label">Работа #3</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="4">
+                    <img src="images/gallery/work4.jpg" alt="Тату работа 4" class="gallery-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="gallery-placeholder" style="display: none;">
+                        <div class="gallery-pattern"></div>
+                        <span class="gallery-label">Работа #4</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="5">
+                    <img src="images/gallery/work5.jpg" alt="Тату работа 5" class="gallery-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="gallery-placeholder" style="display: none;">
+                        <div class="gallery-pattern"></div>
+                        <span class="gallery-label">Работа #5</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-image="6">
+                    <img src="images/gallery/work6.jpg" alt="Тату работа 6" class="gallery-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="gallery-placeholder" style="display: none;">
+                        <div class="gallery-pattern"></div>
+                        <span class="gallery-label">Работа #6</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img class="modal-image" src="" alt="Тату работа">
+            <div class="modal-nav">
+                <button class="modal-prev">‹</button>
+                <button class="modal-next">›</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">График работы</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="schedule-content">
+                <div class="schedule-item">
+                    <div class="schedule-day">Понедельник</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-day">Вторник</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-day">Среда</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-day">Четверг</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-day">Пятница</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-day">Суббота</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="schedule-day">Воскресенье</div>
+                    <div class="schedule-time">10:00 - 03:00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prices Section -->
+    <section class="prices" id="prices">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Прайс-лист</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="prices-grid">
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Маленькие тату</h3>
+                        <div class="price-decoration"></div>
+                    </div>
+                    <div class="price-amount">от 4000₽</div>
+                   
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Средние тату</h3>
+                        <div class="price-decoration"></div>
+                    </div>
+                    <div class="price-amount">от 9000₽</div>
+                    
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Большие тату</h3>
+                        <div class="price-decoration"></div>
+                    </div>
+                    <div class="price-amount">от 17000₽</div>
+                    
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Индивидуальный эскиз</h3>
+                        <div class="price-decoration"></div>
+                    </div>
+                    <div class="price-amount">от 5000₽</div>
+                    <p class="price-description">Уникальный дизайн</p>
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Доработка/Перекрытие</h3>
+                        <div class="price-decoration"></div>
+                    </div>
+                    <div class="price-amount">от 8000₽</div>
+                    <p class="price-description">Индивидуальный расчет</p>
+                </div>
+                <div class="price-card">
+                    <div class="price-header">
+                        <h3>Консультация</h3>
+                        <div class="price-decoration"></div>
+                    </div>
+                    <div class="price-amount">Бесплатно</div>
+                    <p class="price-description">Обсуждение эскиза</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Онлайн-запись</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <!-- 
+                ИНСТРУКЦИЯ ПО НАСТРОЙКЕ GOOGLE FORM:
+                1. Создайте форму в Google Forms: https://forms.google.com
+                2. Добавьте поля: Имя, Телефон, Дата, Время, Услуга, Комментарии
+                3. Нажмите "Отправить" → выберите иконку "<>" (HTML)
+                4. Скопируйте URL формы
+                5. Замените GOOGLE_FORM_URL ниже на ваш URL
+                6. Убедитесь, что форма настроена на прием ответов
+            -->
+            <div class="google-form-wrapper">
+                <iframe 
+                    id="googleForm"
+                    src="https://docs.google.com/forms/d/e/1FAIpQLSdK1V9pUpri7fdlZpLWV-KNSKfMe3dzsepA2DEqkPU32XSKTg/viewform?embedded=true" 
+                    width="100%" 
+                    height="1200" 
+                    frameborder="0" 
+                    marginheight="0" 
+                    marginwidth="0"
+                    title="Форма записи">
+                    Загрузка…
+                </iframe>
+            </div>
+            <div class="form-note">
+                <p>Если форма не отображается, <a href="https://docs.google.com/forms/d/e/1FAIpQLSdK1V9pUpri7fdlZpLWV-KNSKfMe3dzsepA2DEqkPU32XSKTg/viewform" target="_blank">откройте её в новой вкладке</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Контакты</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="contacts-content">
+                <div class="contacts-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-text">
+                            <h3>Телефон</h3>
+                            <a href="tel:+7 951 251 3980">+7 951 251 3980</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-text">
+                            <h3>Адрес студии</h3>
+                            <p>г. Челябинск, ул.  солнечная, д. 10</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div class="contact-text">
+                            <h3>Социальные сети</h3>
+                            <div class="social-links">
+                                
+                                <a href="https://vk.com/life02years" class="social-link">VK</a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts-map">
+                    <div class="map-wrapper">
+                        <div id="yandex-map" style="width: 100%; height: 100%; min-height: 400px;"></div>
+                        <div class="map-placeholder" id="map-placeholder" style="display: none;">
+                            <div class="map-pattern"></div>
+                            <p>Загрузка карты...</p>
+                        </div>
+                    </div>
+                    <div class="map-link-wrapper">
+                        <a href="https://yandex.ru/maps/?text=Челябинск,+ул.+Солнечная,+д.+10" target="_blank" rel="noopener noreferrer" class="map-link">
+                            📍 Открыть в Яндекс.Картах
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-section">
+                        <div class="footer-logo">РЕГИНА</div>
+                        <p class="footer-tagline">Черно-белые тату в аниме стиле</p>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Навигация</h3>
+                        <ul class="footer-links">
+                            <li><a href="#home">Главная</a></li>
+                            <li><a href="#about">О мастере</a></li>
+                            <li><a href="#gallery">Галерея</a></li>
+                            <li><a href="#booking">Запись</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Контакты</h3>
+                        <ul class="footer-links">
+                            <li><a href="tel:+79512513980">+7 951 251 3980</a></li>
+                            <li>г. Челябинск, ул. Солнечная, д. 10</li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3 class="footer-title">Социальные сети</h3>
+                        <div class="footer-social">
+                            <a href="https://vk.com/life02years" class="footer-social-link" target="_blank" rel="noopener noreferrer">VK</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="footer-copyright">&copy; 2025 voodoo. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
